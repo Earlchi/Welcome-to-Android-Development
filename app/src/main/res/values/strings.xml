@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HelloAndroidApp</string>
+    <string name="welcome_message">Welcome to Android Development!</string>
+    <string name="button_click">Click Me!</string>
+    <string name="clicked_message">You clicked the button!</string>
+    <string name="reset_button">Reset</string>
+</resources>
